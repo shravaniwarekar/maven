@@ -1,0 +1,153 @@
+Here are **two things** you asked for:
+
+1️⃣ **A clean summary of all steps**
+2️⃣ **Where you can see (open) your blog website**
+
+Let’s do both clearly and simply.
+
+---
+
+# ✅ **1. Summary of All Steps (Very Simple)**
+
+### **STEP 1 — Open VS Code**
+
+Open Visual Studio Code.
+
+---
+
+### **STEP 2 — Install Extensions**
+
+Press **Ctrl + Shift + X**, install:
+
+* Extension Pack for Java
+* Maven for Java
+* Test Runner for Java
+
+---
+
+### **STEP 3 — Create Maven Project**
+
+Press **Ctrl + Shift + P → “Maven: Create Maven Project”**
+Select:
+
+* **maven-archetype-quickstart**
+* GroupId → `com.example`
+* ArtifactId → `demo`
+* Choose folder to save project
+
+---
+
+### **STEP 4 — Add Blog Website Files**
+
+Add inside:
+
+```
+demo/src/main/resources/
+```
+
+Files:
+
+* index.html
+* blog.html
+* static/style.css
+
+(This completes the “two-page blog website” requirement.)
+
+---
+
+### **STEP 5 — Verify Java & Maven**
+
+In terminal:
+
+```
+java -version
+mvn -version
+```
+
+---
+
+### **STEP 6 — Build Project**
+
+In VS Code terminal:
+
+```
+mvn package
+```
+
+This will generate a JAR file:
+
+```
+demo/target/demo-1.0-SNAPSHOT.jar
+```
+
+---
+
+### **STEP 7 — (Optional) Run Java App**
+
+```
+cd target
+java -jar demo-1.0-SNAPSHOT.jar
+```
+
+(This shows the Java program runs — NOT your website.)
+
+---
+
+### **STEP 8 — Push to GitHub**
+
+Initialize git:
+
+```
+git init
+git add .
+git commit -m "Maven blog website"
+git branch -M main
+git remote add origin <your repo link>
+git push -u origin main
+```
+
+---
+
+# ✅ **2. Where Can You See the Blog Website?**
+
+Your blog website is made using **HTML files**, so you open it **just like a normal webpage**.
+
+### ✔ Method 1 — Open directly from file explorer
+
+Go to:
+
+```
+demo/src/main/resources/
+```
+
+Double-click **index.html**.
+
+It will open in your browser (Chrome, Edge, etc.)
+
+Then click the link to go to **blog.html**.
+
+---
+
+### ✔ Method 2 — Open inside VS Code
+
+Right-click **index.html → Open with Live Server**
+(only if you installed Live Server extension)
+
+---
+
+### ❗ Important:
+
+Maven does **NOT** run your HTML pages automatically.
+It only **bundles** them in your project.
+
+You view the blog pages manually, like normal HTML files.
+
+---
+
+If you want, I can also show you how to:
+
+🌐 Run the website on a local server
+📦 Package website inside the Jar
+🚀 Deploy it online
+
+Just tell me **"show me server method"** or **"deploy method"**.
